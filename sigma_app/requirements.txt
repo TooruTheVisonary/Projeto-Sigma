@@ -1,0 +1,5 @@
+fastapi>=0.110,<1
+uvicorn[standard]>=0.29,<1
+pymysql>=1.1,<2
+argon2-cffi>=23.1
+pydantic>=2.6,<3

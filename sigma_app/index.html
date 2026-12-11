@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SIGMA – IFPA Campus Belém</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f9f3;--fg:#0f3d20;--pn:#fff;--ac:#18853c;--g:#2f9e41;--gd:#146b30;--mi:#d3eed9;--hi:#fff;--ln:#0f3d20;--mu:#4a6b55;--sf:#e3f5e8;--fr:#146b30;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#06170d;--fg:#e6f7ea;--pn:#0e2a18;--ln:#86d9a1;--mu:#a9c9b3;--sf:#12351f;--mi:#174a2b;--fr:#9be8b4}}
+:root[data-theme=dark]{--bg:#06170d;--fg:#e6f7ea;--pn:#0e2a18;--ln:#86d9a1;--mu:#a9c9b3;--sf:#12351f;--mi:#174a2b;--fr:#9be8b4}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:12px 14px 20px}
+h1{margin:.2em 0 .1em;font-size:clamp(2rem,9vw,3.4rem);line-height:1.2;font-weight:400}
+h2{margin:0 0 .5em;font-size:1.35rem;display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+.rn{display:inline-block;line-height:1.2}
+.rn b{display:inline-block;font-weight:400;padding:0 .1em;transform:rotate(var(--r));box-shadow:0 0 0 2px var(--ln)}
+.rn .r0{background:var(--fg);color:var(--bg);font-family:Anton,Impact,sans-serif}
+.rn .r1{background:#fff;color:#0f3d20;font-family:Georgia,serif;font-weight:900}
+.rn .r2{background:var(--ac);color:#fff;font-family:Anton,Impact,sans-serif}
+.rn .r3{background:var(--hi);color:#0f3d20;font-family:"Courier New",monospace;font-weight:900}
+.sp{display:inline-block;width:.4em}
+.mu{color:var(--mu)}.cc{text-align:center}
+.hd{display:flex;gap:14px;align-items:center;padding:8px 0}
+.lv{background:var(--hi);color:#0f3d20;border:3px solid var(--ln);padding:6px 14px;transform:skew(-8deg);font:30px Anton,Impact,sans-serif;text-align:center;line-height:1}
+.lv small{display:block;font:700 .6rem "Atkinson Hyperlegible",sans-serif}
+.xp{flex:1}
+.bar{height:16px;border:3px solid var(--ln);background:var(--pn);transform:skew(-12deg);overflow:hidden;margin:4px 0}
+.bar i{display:block;height:100%;background:var(--ac)}
+.tb{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.tb button{flex:1;min-width:84px;min-height:44px;font:inherit;font-weight:700;border:3px solid var(--ln);background:var(--pn);color:var(--fg);cursor:pointer;transform:skew(-8deg)}
+.tb button[aria-current=true]{background:var(--ac);color:#fff}
+.c{background:var(--pn);border:3px solid var(--ln);padding:16px;margin-bottom:20px;box-shadow:6px 6px 0 var(--ac)}
+.g2{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.g2 .c{margin-bottom:0}
+.b{font:inherit;font-weight:700;min-height:44px;padding:8px 18px;border:3px solid var(--ln);background:var(--fg);color:var(--bg);cursor:pointer;transform:skew(-8deg);box-shadow:4px 4px 0 var(--g);margin:4px 4px 4px 0}
+.b:hover:not(:disabled){background:var(--ac);color:#fff}
+.b.s{background:var(--pn);color:var(--fg)}
+.b:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--fr);outline-offset:3px}
+.hm{display:grid;gap:22px}
+@media(min-width:720px){.hm{grid-template-columns:1fr 1fr}}
+.mi{display:block;background:none;border:0;padding:.1em .2em;margin:.4em 0;font-size:clamp(1.7rem,7vw,2.6rem);cursor:pointer;transform:rotate(-2deg);transition:transform .15s,filter .15s;text-align:left}
+.mi:hover,.mi:focus-visible{transform:rotate(-2deg) scale(1.1) translateX(10px);filter:drop-shadow(6px 6px 0 var(--ac))}
+.pn{position:relative;overflow:hidden;min-height:320px;border:3px solid var(--ln);background:repeating-conic-gradient(from 0deg at 82% 18%,var(--mi) 0 9deg,var(--pn) 9deg 18deg)}
+.pl{display:inline-block;background:var(--fg);color:var(--bg);padding:4px 14px;font:20px Anton,sans-serif;transform:rotate(-3deg) skew(-8deg);margin:14px}
+.ds{position:relative;z-index:2;margin:10px 14px;padding:12px;background:var(--pn);border:3px solid var(--ln);font-weight:700}
+.mt{position:absolute;left:0;right:0;bottom:0;height:90px}
+.m1{background:var(--g);clip-path:polygon(0 100%,0 55%,16% 22%,30% 58%,50% 8%,68% 50%,82% 28%,100% 60%,100% 100%)}
+.m2{background:var(--mi);height:120px;clip-path:polygon(0 100%,0 40%,25% 10%,45% 55%,70% 15%,100% 50%,100% 100%)}
+.ff{position:absolute;z-index:1;width:7px;height:7px;border-radius:50%;background:var(--g);box-shadow:0 0 9px 4px var(--g);animation:fl 5s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translate(0,0);opacity:.2}50%{transform:translate(14px,-22px);opacity:1}}
+@keyframes wp{from{clip-path:polygon(0 0,0 0,-25% 100%,0 100%)}to{clip-path:polygon(0 0,135% 0,110% 100%,0 100%)}}
+.sc{animation:wp .4s ease-out}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.rm *{animation:none!important;transition:none!important}
+.ic{display:inline-grid;place-items:center;min-width:38px;height:38px;margin-right:8px;background:var(--hi);color:#0f3d20;border:3px solid var(--ln);font:20px Anton,sans-serif;transform:rotate(-4deg)}
+.nd{display:flex;align-items:center;gap:12px;margin:12px 0;padding:10px 12px;background:var(--bg);border:3px solid var(--ln)}
+.nd.z{margin-left:8%}
+.nd.lk{background:repeating-linear-gradient(135deg,var(--mi) 0 8px,var(--bg) 8px 16px)}
+.f1{flex:1}
+.bz{flex:none;width:14px;height:38px;background:#fff;border:2px solid #0f3d20}
+.opt{display:block;width:100%;text-align:left;margin:10px 0;padding:12px 14px;font:inherit;background:var(--bg);color:var(--fg);border:3px solid var(--ln);cursor:pointer;min-height:44px}
+.opt:hover{transform:translateX(6px)}
+.hit{background:var(--gd);color:#fff}.miss{background:var(--pn);color:var(--fg);border-style:dashed}
+.qt{font-size:1.25rem;display:block}
+.wd{font:clamp(1.6rem,7vw,2.4rem) Anton,Impact,sans-serif;letter-spacing:.25em;margin:.4em 0;word-break:break-all}
+.lf{font-size:1.8rem;margin:.2em 0}
+.keys{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:10px 0}
+.k{width:42px;height:44px;border:3px solid var(--ln);background:var(--bg);color:var(--fg);font-family:inherit;font-weight:700;font-size:1rem;text-transform:uppercase;cursor:pointer}
+.k:disabled{opacity:.3;cursor:not-allowed}
+.fgb{height:22px;border:3px solid var(--ln);background:var(--pn);overflow:hidden}
+.fgb i{display:block;height:100%;background:repeating-linear-gradient(90deg,var(--mi) 0 10px,#fff 10px 20px)}
+.g3{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.med{text-align:center;padding:10px;border:3px solid var(--ln);background:var(--bg)}
+.med span{display:block;font-size:2rem}
+.med small{display:block;color:var(--mu)}
+.med.off{filter:grayscale(1);opacity:.75}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:2px dashed var(--mu)}
+.er,.ok{display:inline-block;padding:6px 10px;color:#fff;font-weight:700}
+.er{background:var(--pn);color:var(--fg);border:3px solid var(--fg)}.er::before{content:"! "}.ok{background:var(--gd)}
+.au{max-width:440px;margin:24px auto}
+label{display:block;font-weight:700;margin:12px 0 4px}
+input,select,textarea{width:100%;font:inherit;padding:10px;border:3px solid var(--ln);background:var(--bg);color:var(--fg)}
+input[type=number]{width:120px;text-align:center}
+footer{text-align:center;color:var(--mu);font-size:.85rem;padding:0 14px 30px}
+
+.ifb{position:relative;display:flex;align-items:center;gap:10px;padding:8px 14px 10px;background:var(--gd);color:#fff;font-weight:700;font-size:.9rem;border-bottom:6px solid #fff}
+.ifb::after{content:"";position:absolute;right:0;bottom:-6px;width:38%;height:6px;background:var(--g);clip-path:polygon(8% 0,100% 0,100% 100%,0 100%)}
+.g2 .c:nth-child(even){box-shadow:6px 6px 0 var(--g)}
+.post{position:relative;display:grid;gap:12px;padding:8px 0;margin:18px 0 4px}
+.post::before{content:"";position:absolute;left:34px;top:-14px;bottom:-34px;width:18px;background:var(--fg);border:2px solid var(--pn);outline:2px solid var(--fg);z-index:0}
+.sg{--cp:polygon(0 8%,100% 0,98% 92%,3% 100%);position:relative;z-index:1;display:block;width:100%;border:0;margin:0;padding:14px 30px 14px 24px;background:var(--fg);color:var(--fg);text-align:left;font:inherit;font-size:clamp(1.5rem,6vw,2.1rem);line-height:1.25;cursor:pointer;clip-path:var(--cp);transition:scale .15s,translate .15s}
+.sg::before,.sg::after{content:"";position:absolute;clip-path:var(--cp);z-index:-1}
+.sg::before{inset:4px;background:var(--pn)}
+.sg::after{inset:8px;background:var(--sf)}
+.sg:nth-child(1){rotate:-2deg}
+.sg:nth-child(2){--cp:polygon(2% 0,100% 10%,96% 100%,0 90%);rotate:1.5deg;margin-left:14px;width:calc(100% - 14px)}
+.sg:nth-child(3){--cp:polygon(0 0,97% 8%,100% 100%,3% 92%);rotate:-1deg}
+.sg:nth-child(4){--cp:polygon(3% 10%,100% 0,97% 90%,0 100%);rotate:2deg;margin-left:10px;width:calc(100% - 10px)}
+.sg:hover,.sg:focus-visible,.sg[aria-current=true]{scale:1.05;translate:10px 0}
+.sg:hover::after,.sg:focus-visible::after,.sg[aria-current=true]::after{background:var(--ac)}
+.sg:focus-visible{outline:none}
+.sg:focus-visible .rn{text-decoration:underline 4px #fff;text-underline-offset:6px}
+.sg:hover .rn .r2,.sg:focus-visible .rn .r2,.sg[aria-current=true] .rn .r2{background:#fff;color:var(--ac)}
+.au2{display:grid;gap:30px;max-width:900px;margin:18px auto;align-items:start}
+@media(min-width:760px){.au2{grid-template-columns:5fr 6fr}}
+.au2 h1{margin-top:0}
+.au2 .c{margin-bottom:0}
+.ck{display:flex;align-items:center;gap:10px;font-weight:400;margin:14px 0 6px}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--ac)}
+.hint{margin:4px 0 0;font-size:.85rem;color:var(--mu)}
+
+footer{max-width:max-content;margin:0 auto 30px;padding:4px 14px;background:var(--pn);border:3px solid var(--ln)}
+
+.bgf{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:var(--bg)}
+.bgf i{position:absolute}
+.ph{inset:0;background:url(/static/fundo-ifpa.jpg) center/cover no-repeat,var(--bg)}
+.tn{display:none}
+.pgl{display:grid;gap:26px;align-items:start}
+@media(min-width:800px){.pgl{grid-template-columns:280px 1fr}}
+.pgl .post{margin-top:6px}
+.pgl .sg{font-size:clamp(1rem,4vw,1.15rem);padding:12px 18px}.pgl .rn{white-space:nowrap}
+.pgl h1{margin:0 0 .5em}
+textarea{resize:vertical;line-height:1.5}
+details.c summary{cursor:pointer;min-height:44px}
+h3{margin:1em 0 .3em}
+.bk{margin:8px 0 12px}
+.hd{background:var(--pn);border:3px solid var(--ln);padding:8px 14px;margin:8px 0 14px}
+main>h1,main>p,section>h1,section>p{display:table;max-width:100%;background:var(--pn);border:3px solid var(--ln);padding:2px 12px}
+.k[aria-current=true]{background:var(--ac);color:#fff}
+</style>
+</head>
+<body>
+<div class="bgf" aria-hidden="true"><i class="ph"></i><i class="tn"></i></div>
+<div class="ifb">IFPA · Campus Belém · Técnico em Desenvolvimento de Sistemas</div>
+<div class="w" id="app"></div>
+<footer>Projeto Integrador · IFPA Campus Belém · Equipe SIGMA</footer>
+<script>
+const NM={pt:'Português',mat:'Matemática'},IC={pt:'Aa',mat:'x²'},LV=['Fácil','Média','Difícil'];
+
+/* ---------- Estado: tudo vem do servidor (nada é guardado no navegador) ---------- */
+let CAT=null,TP=[],TPS=[],CP=[],LIM=90,PS=50,CF={th:'auto',sn:1,rm:0},me=false,S=null,V='home',AU='in',MSG=null,ERR=null,BUSY=0,BOOT=1,LE='',LN='',Z=null,G=null,D=null,DLD=0,RZ=0,AN=1,RDL=null,SMH=null;
+const LDG={};
+async function api(m,p,b){
+  let r;
+  try{r=await fetch(p,{method:m,headers:b?{'Content-Type':'application/json'}:{},credentials:'same-origin',body:b?JSON.stringify(b):undefined})}
+  catch(e){throw new Error('Sem conexão com o servidor. Verifique sua internet e tente de novo.')}
+  let j=null;try{j=await r.json()}catch(e){}
+  if(r.status==401&&me&&!/\/auth\//.test(p)){me=false;S=null;D=X=RDL=SMH=Z=G=null;AU='in';MSG=['er','Sua sessão expirou. Entre novamente.'];AN=1;R();throw new Error('')}
+  if(!r.ok)throw new Error((j&&j.detail)||'Algo deu errado. Tente de novo.');
+  return j;
+}
+async function run(f){if(BUSY)return;BUSY=1;try{await f()}catch(e){if(e.message){ERR=e.message;R()}}finally{BUSY=0}}
+async function carregar(){S=await api('GET','/api/estado');CF=S.cf;ap()}
+function prep(){TP=CAT.assuntos.filter(a=>a.diag).map(a=>[a.codigo,a.disc,esc(a.nome),esc(a.comp||'')]);TPS=CAT.assuntos.map(a=>[a.codigo,a.disc,esc(a.nome)]);CP=CAT.competencias.map(c=>[c.codigo,esc(c.nome),esc(c.descricao)]);LIM=CAT.limite_simulado;PS=CAT.ps}
+async function boot(){
+  try{CAT=await api('GET','/api/catalogo');prep()}catch(e){ERR=e.message;BOOT=0;R();return}
+  try{await carregar();me=true}catch(e){me=false}
+  BOOT=0;R();
+}
+function ldl(k){LDG[k]=1;api('GET',k=='rd'?'/api/redacoes':'/api/simulados/historico').then(r=>{if(k=='rd')RDL=r;else SMH=r}).catch(e=>{ERR=e.message;if(k=='rd')RDL=[];else SMH=[]}).finally(()=>{LDG[k]=0;R()})}
+const QI=i=>({id:i.id_item,t:i.assunto,s:(TPS.find(a=>a[0]==i.assunto)||[])[1],q:esc(i.enunciado),o:i.alternativas.map(esc),a:null,e:null});
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let SB='all',RDT={t:'',x:''},RV=0,RB=0;
+const lvl=()=>Math.floor(S.xp/100)+1;
+const acc=k=>S.st[k][0]?Math.round(S.st[k][1]/S.st[k][0]*100):0;
+const sc=()=>{const x=AN?' sc':'';AN=0;return x};
+const SBI=v=>v=='rd'?'esc':v=='sm'?'cfg':'all';
+const TS=t=>TP.find(x=>x[0]==t)[1],TN=t=>TP.find(x=>x[0]==t)[2];
+const PL=()=>S.dg.w.length?S.dg.w:TP.map(t=>t[0]);
+function ap(){const r=document.documentElement;CF.th=='auto'?r.removeAttribute('data-theme'):r.setAttribute('data-theme',CF.th);document.body.classList.toggle('rm',!!CF.rm)}
+let AC;function bp(ok){if(!CF.sn)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type='square';o.frequency.value=ok?660:180;g.gain.value=.05;o.connect(g);g.connect(AC.destination);o.start();o.stop(AC.currentTime+.12)}catch(e){}}
+const RR=[-4,3,-2,5,-5,2];
+const rn=t=>`<span class="rn" role="img" aria-label="${t}">${[...t].map((c,i)=>c==' '?'<i class="sp"></i>':`<b class="r${i%4}" style="--r:${RR[i%6]}deg" aria-hidden="true">${c}</b>`).join('')}</span>`;
+
+
+function tabAu(m){AU=m;MSG=null;AN=1;R()}
+function au(e){
+  e.preventDefault();
+  const f=e.target,q=k=>f.elements[k]?f.elements[k].value:'';
+  const n=q('n').trim(),em=q('e').trim().toLowerCase(),p=q('p');
+  LE=em;LN=n;
+  if(AU=='up'){
+    if(!n||!em||!p)MSG=['er','Preencha nome, e-mail e senha.'];
+    else if(!/^\S+@\S+\.\S+$/.test(em))MSG=['er','Informe um e-mail válido.'];
+    else if(p.length<8)MSG=['er','A senha precisa ter ao menos 8 caracteres.'];
+    else if(p!==q('p2'))MSG=['er','As senhas não coincidem. Digite a mesma senha nos dois campos.'];
+    else{run(async()=>{try{await api('POST','/api/auth/registrar',{nome:n,email:em,senha:p});AU='in';LN='';MSG=['ok','Cadastro realizado! Agora entre com seu e-mail e senha.']}catch(x){MSG=['er',x.message]}R()});return}
+  }else{
+    if(!em||!p)MSG=['er','Informe e-mail e senha.'];
+    else{run(async()=>{try{await api('POST','/api/auth/entrar',{email:em,senha:p});await carregar();me=true;D=null;V='home';MSG=null;LE='';AN=1}catch(x){MSG=['er',x.message]}R()});return}
+  }
+  R();
+}
+function tp(c){document.querySelectorAll('.pwf').forEach(i=>i.type=c?'text':'password')}
+function out(){run(async()=>{try{await api('POST','/api/auth/sair')}catch(e){}me=false;S=null;D=X=RDL=SMH=Z=G=null;CF={th:'auto',sn:1,rm:0};ap();AU='in';MSG=null;V='home';AN=1;R()})}
+const AUV=()=>{const up=AU=='up';return `<div class="au2${sc()}"><section><h1>${rn('SIGMA')}</h1><p style="font-size:1.1rem;margin:0">Reforço escolar com trilhas e jogos para o Ensino Médio.</p><div class="post" role="group" aria-label="Acesso à conta"><button class="sg" aria-current="${!up}" onclick="tabAu('in')">${rn('ENTRAR')}</button><button class="sg" aria-current="${up}" onclick="tabAu('up')">${rn('CADASTRAR')}</button></div><div class="pn" style="min-height:150px;margin-top:40px" aria-hidden="true">${ff()}<div class="mt m2"></div><div class="mt m1"></div></div></section><section class="c" style="box-shadow:8px 8px 0 var(--g)"><h2>${up?'Crie sua conta':'Bem-vindo de volta'}</h2><p class="mu">${up?'Preencha os campos abaixo para começar suas trilhas.':'Entre para continuar de onde parou.'}</p><form onsubmit="au(event)" novalidate>${up?'<label for="n">Nome</label><input id="n" name="n" autocomplete="name" value="'+esc(LN)+'">':''}<label for="e">E-mail</label><input id="e" name="e" type="email" autocomplete="email" value="${esc(LE)}"><label for="p">Senha</label><input id="p" class="pwf" name="p" type="password" autocomplete="${up?'new-password':'current-password'}">${up?'<p class="hint">Use ao menos 8 caracteres.</p><label for="p2">Confirmar senha</label><input id="p2" class="pwf" name="p2" type="password" autocomplete="new-password">':''}<label class="ck"><input type="checkbox" onchange="tp(this.checked)"> Mostrar senha</label><p aria-live="polite">${MSG?`<span class="${MSG[0]}" role="alert">${MSG[1]}</span>`:''}</p><button class="b" type="submit">${up?'Criar minha conta':'Entrar'}</button></form></div>`};
+
+const HD=()=>`<div class="hd"><div class="lv"><small>NÍVEL</small>${lvl()}</div><div class="xp"><b>${esc(S.n)} · ${S.xp} XP</b><div class="bar" role="progressbar" aria-valuenow="${S.xp%100}" aria-valuemin="0" aria-valuemax="100"><i style="width:${S.xp%100}%"></i></div><small class="mu">Faltam ${100-S.xp%100} XP para o próximo nível</small></div></div>`;
+const TB=[['home','Início'],['tr','Trilhas'],['jg','Jogos'],['sm','Simulados'],['rd','Redação'],['pf','Desempenho'],['cf','Conta']];
+const BKB=()=>`<div class="bk"><button class="b s" onclick="go('home')" aria-label="Voltar ao menu principal">← Voltar</button></div>`;
+const NAV=()=>`<nav class="tb" aria-label="Seções">${TB.map(t=>`<button aria-current="${V==t[0]}" onclick="go('${t[0]}')">${t[1]}</button>`).join('')}</nav>`;
+function go(v){if(G&&G.t)clearInterval(G.t);V=v;SB=SBI(v);MSG=null;ERR=null;Z=G=null;RZ=0;AN=1;try{if(location.hash.slice(1)!=v)location.hash=v}catch(e){}R()}
+
+function dgStart(){
+  DLD=1;
+  api('POST','/api/diagnostico/iniciar').then(r=>{D={id:r.id_sessao,it:r.itens.map(QI),n:0,r:null,c:{},fin:0}}).catch(e=>{ERR=e.message}).finally(()=>{DLD=0;R()});
+}
+function dpick(j){run(async()=>{if(D.r!=null)return;const q=D.it[D.n];const r=await api('POST','/api/sessoes/'+D.id+'/responder',{id_item:q.id,escolha:j});D.r=j;q.a=r.correta_pos;q.e=esc(r.explicacao);if(r.correta)D.c[q.t]=(D.c[q.t]||0)+1;bp(r.correta);R()})}
+function dnx(){run(async()=>{if(D.n+1>=D.it.length){await api('POST','/api/sessoes/'+D.id+'/finalizar',{});await carregar();D.fin=1;AN=1}else{D.n++;D.r=null}R()})}
+const DGV=()=>{
+  if(D.fin){const tot=TP.reduce((a,t)=>a+S.dg.s[t[0]],0);return `<div class="c cc"><h2 style="justify-content:center">${rn('RESULTADO')}</h2><p>Você acertou <b>${tot} de 16</b> questões.</p><p class="mu">${S.dg.w.length?'Montamos trilhas só com os assuntos que precisam de reforço.':'Você foi bem em todos os assuntos! Liberamos todas as trilhas para aperfeiçoar.'}</p><div style="text-align:left">${TP.map(t=>{const s=S.dg.s[t[0]];return `<div class="row"><span>${t[2]}</span><span class="${s<2?'er':'ok'}">${s}/2 · ${s<2?'reforçar':'em dia'}</span></div>`}).join('')}</div><button class="b" onclick="D=null;go('tr')">Ver minhas trilhas</button></div>`}
+  const q=D.it[D.n];
+  return `${D.n==0&&D.r==null?`<h1>${rn('TESTE INICIAL')}</h1><p class="mu">Responda 16 questões de Português e Matemática para descobrirmos o que reforçar. Seu desempenho define suas trilhas.</p>`:''}<div class="c"><p class="mu">Teste diagnóstico · questão ${D.n+1} de ${D.it.length}</p><div class="bar" aria-hidden="true"><i style="width:${D.n/D.it.length*100}%"></i></div><h2 class="qt">${q.q}</h2>${q.o.map((t,j)=>`<button class="opt ${D.r!=null?(j==q.a?'hit':j==D.r?'miss':''):''}" onclick="dpick(${j})">${D.r!=null?(j==q.a?'✓ ':j==D.r?'✗ ':''):''}${t}</button>`).join('')}${D.r!=null?`<p role="status"><b>${D.r==q.a?'Correto!':'Resposta incorreta.'}</b> ${q.e}</p><button class="b" onclick="dnx()">${D.n+1<D.it.length?'Próxima questão':'Ver resultado'}</button>`:''}</div>`};
+
+const MN=[['tr','TRILHAS','Reforce os assuntos do seu teste, do fácil ao difícil.'],['jg','JOGOS','Treine jogando e ganhe XP extra.'],['sm','SIMULADOS','Monte simulados no estilo Enem com os assuntos e a quantidade que quiser.'],['rd','REDAÇÃO','Escreva, receba uma pré-análise e avalie pelas 5 competências do Enem.'],['pf','DESEMPENHO','Veja acertos, níveis e medalhas.'],['cf','CONTA','Tema, som e sair da trilha.']];
+function ds(t){const e=$('ds');if(e)e.textContent=t}
+const ff=()=>Array.from({length:7},()=>`<i class="ff" style="left:${Math.floor(Math.random()*92)}%;top:${40+Math.floor(Math.random()*45)}%;animation-delay:${(Math.random()*4).toFixed(1)}s"></i>`).join('');
+const HM=()=>`<div class="hm"><div class="post" role="group" aria-label="Menu principal">${MN.map(m=>`<button class="sg" onmouseover="ds('${m[2]}')" onfocus="ds('${m[2]}')" onclick="go('${m[0]}')">${rn(m[1])}</button>`).join('')}</div><div class="pn"><span class="pl">MENU: PRINCIPAL</span><div class="ds" id="ds" aria-live="polite">${MN[0][2]}</div>${ff()}<div class="mt m2"></div><div class="mt m1"></div></div></div><div class="g2" style="margin-top:22px">${['pt','mat'].map(k=>`<div class="c"><h2><span class="ic">${IC[k]}</span>${NM[k]}</h2><p class="mu">${acc(k)}% de acertos até agora</p><div class="bar"><i style="width:${acc(k)}%"></i></div><button class="b" onclick="go('tr')">Abrir trilha</button></div>`).join('')}</div>`;
+
+
+const SUB={sm:[['cfg','MONTAR'],['hist','HISTÓRICO']],tr:[['all','VISÃO GERAL'],['pt','PORTUGUÊS'],['mat','MATEMÁTICA']],jg:[['all','VISÃO GERAL'],['forca','FORCA'],['corrida','CORRIDA']],rd:[['esc','ESCREVER'],['rub','RUBRICA'],['hist','HISTÓRICO']]};
+const SM=()=>`<div class="post" role="group" aria-label="Menu da página">${SUB[V].map(m=>`<button class="sg" aria-current="${SB==m[0]}" onclick="sub('${m[0]}')">${rn(m[1])}</button>`).join('')}</div>`;
+function sub(x){if(G&&G.t)clearInterval(G.t);Z=G=null;SB=x;MSG=null;ERR=null;AN=1;R()}
+const PG=c=>`<div class="pgl"><aside>${SM()}</aside><section>${c}</section></div>`;
+
+
+function start(k,i){run(async()=>{const r=await api('POST','/api/trilhas/iniciar',{assunto:k,nivel:i+1});Z={id:r.id_sessao,k,i,n:0,c:0,r:null,p:null,b:0,xp:0,it:r.itens.map(QI)};R()})}
+function pick(j){run(async()=>{if(Z.r!=null)return;const q=Z.it[Z.n];const r=await api('POST','/api/sessoes/'+Z.id+'/responder',{id_item:q.id,escolha:j});Z.r=j;q.a=r.correta_pos;q.e=esc(r.explicacao);if(r.correta)Z.c++;bp(r.correta);R()})}
+function nx(){run(async()=>{if(Z.n+1>=Z.it.length){const r=await api('POST','/api/sessoes/'+Z.id+'/finalizar',{});Z.p=r.pct;Z.b=r.bonus;Z.xp=r.xp;await carregar()}else{Z.n++;Z.r=null}R()})}
+const QZ=()=>{
+  if(Z.p!=null)return `<div class="c cc"><h2 style="justify-content:center">${rn(Z.p>=PS?'TRILHA CONCLUÍDA':'TENTE DE NOVO')}</h2><p>Você acertou ${Z.c} de ${Z.it.length} (${Z.p}%).</p><p><b>+${Z.xp} XP</b>${Z.b?' com bônus da primeira conclusão':''}</p>${Z.p<PS?'<p class="mu">Acerte ao menos metade para dissipar a névoa do próximo nível.</p>':''}<button class="b" onclick="Z=null;R()">Voltar às trilhas</button></div>`;
+  const q=Z.it[Z.n];
+  return `<div class="c"><p class="mu">${NM[TS(Z.k)]} · ${TN(Z.k)} · ${LV[Z.i]} · questão ${Z.n+1} de ${Z.it.length}</p><h2 class="qt">${q.q}</h2>${q.o.map((t,j)=>`<button class="opt ${Z.r!=null?(j==q.a?'hit':j==Z.r?'miss':''):''}" onclick="pick(${j})">${Z.r!=null?(j==q.a?'✓ ':j==Z.r?'✗ ':''):''}${t}</button>`).join('')}${Z.r!=null?`<p role="status"><b>${Z.r==q.a?'Correto!':'Resposta incorreta.'}</b> ${q.e}</p><button class="b" onclick="nx()">${Z.n+1<Z.it.length?'Próxima questão':'Ver resultado'}</button>`:''}</div>`};
+const TL=s=>{const l=TP.filter(t=>t[1]==s&&PL().includes(t[0]));return `<div class="c"><h2><span class="ic">${IC[s]}</span>${NM[s]}</h2>${l.length?l.map(t=>`<p><b>${t[2]}</b><br><span class="mu">${t[3]} · teste: ${S.dg.s[t[0]]}/2</span></p>${LV.map((n,i)=>{const b=S.d[t[0]+i],lk=i&&!(S.d[t[0]+(i-1)]>=PS);return `<div class="nd${i%2?' z':''}${lk?' lk':''}"><i class="bz"></i><div class="f1"><b>${n}</b><div class="mu">${lk?'Coberto de névoa. Conclua o nível anterior.':b==null?'Ainda não feito':'Melhor resultado: '+b+'%'}</div></div><button class="b" ${lk?'disabled':''} onclick="start('${t[0]}',${i})">${b==null?'Começar':'Refazer'}</button></div>`}).join('')}`).join(''):'<p class="mu">Nenhum assunto desta matéria precisa de reforço. Bom trabalho!</p>'}</div>`};
+const TR=()=>Z?PG(QZ()):PG(`<h1>${rn('TRILHAS')}</h1>`+(SB=='all'?`<p class="mu">Trilhas montadas a partir do seu teste. Em cada assunto, acerte ao menos metade para dissipar a névoa do próximo nível.</p>${S.dg.w.length?'':'<p class="mu">Você foi bem em todos os assuntos! Aqui estão todas as trilhas para aperfeiçoar.</p>'}<div class="g2">${['pt','mat'].map(k=>{const l=TP.filter(t=>t[1]==k&&PL().includes(t[0]));return `<div class="c"><h2><span class="ic">${IC[k]}</span>${NM[k]}</h2><p class="mu">${acc(k)}% de acertos · ${l.reduce((a,t)=>a+[0,1,2].filter(i=>S.d[t[0]+i]>=PS).length,0)} de ${l.length*3} níveis concluídos</p><div class="bar"><i style="width:${acc(k)}%"></i></div><button class="b" onclick="sub('${k}')">Abrir trilha</button></div>`}).join('')}</div>`:TL(SB)));
+
+
+function forca(){run(async()=>{const r=await api('POST','/api/jogos/forca/iniciar');SB='forca';G={ui:FU,id:r.id_partida,h:esc(r.dica),pal:Array(r.tamanho).fill(null),w:'',l:[],e:0,mx:r.erros_max,d:0,xp:0};R()})}
+function tl(c){run(async()=>{if(G.d||G.l.includes(c))return;const r=await api('POST','/api/jogos/forca/'+G.id+'/letra',{letra:c});G.l.push(c);r.posicoes.forEach(p=>G.pal[p]=c);G.e=r.erros;bp(r.acertou);if(r.status!='andamento'){G.d=r.status=='vitoria'?1:2;G.w=r.palavra;G.xp=r.xp;if(G.xp)await carregar()}R()})}
+const FU=()=>`<div class="c cc"><h2 style="justify-content:center">${rn('FORCA DA GRAMÁTICA')}</h2><p class="mu">Dica: ${G.h}</p><p class="lf" role="img" aria-label="Folhas restantes: ${G.mx-G.e}">${'🍃'.repeat(G.mx-G.e)}${'🍂'.repeat(G.e)}</p><p class="wd">${(G.d==2?[...G.w]:G.pal.map(c=>c||'_')).join(' ')}</p>${G.d?`<p><b>${G.d==1?'Você acertou! +'+G.xp+' XP':'A palavra era “'+G.w+'”.'}</b></p><button class="b" onclick="forca()">Jogar de novo</button> <button class="b s" onclick="go('jg')">Sair</button>`:`<div class="keys">${'abcdefghijklmnopqrstuvwxyz'.split('').map(c=>`<button class="k" ${G.l.includes(c)?'disabled':''} onclick="tl('${c}')" aria-label="Letra ${c}">${c}</button>`).join('')}</div><button class="b s" onclick="go('jg')">Sair do jogo</button>`}</div>`;
+function corrida(){run(async()=>{const r=await api('POST','/api/jogos/corrida/iniciar');SB='corrida';if(G&&G.t)clearInterval(G.t);G={ui:CU,id:r.id_partida,s:0,st:0,T:r.tempo_limite,tm:r.tempo_limite,d:0,m:'',eq:r.equacao,xp:0,t:setInterval(()=>{G.tm--;if(G.tm<=0){clearInterval(G.t);fimC()}else{const e=$('tm'),f=$('fg');if(e)e.textContent=G.tm;if(f)f.style.width=(G.T-G.tm)/G.T*100+'%'}},1000)};R()})}
+async function fimC(){const g=G;try{const r=await api('POST','/api/jogos/corrida/'+g.id+'/finalizar',{});g.s=r.pontuacao;g.xp=r.xp;await carregar()}catch(e){if(e.message)ERR=e.message}g.d=1;R()}
+function ans(){run(async()=>{const v=$('in');if(!v||v.value===''||G.d)return;const r=await api('POST','/api/jogos/corrida/'+G.id+'/responder',{valor:+v.value});if(r.expirou){clearInterval(G.t);G.d=1;G.s=r.pontuacao;G.xp=r.xp;await carregar();R();return}G.s=r.pontuacao;G.st=r.sequencia;G.m=r.acertou?'Certo!'+(r.sequencia>1?' Combo x'+r.sequencia:''):'Errou. Era x = '+r.x_correto;G.eq=r.equacao;bp(r.acertou);R()})}
+const CU=()=>G.d?`<div class="c cc"><h2 style="justify-content:center">${rn('TEMPO ESGOTADO')}</h2><p>Você resolveu ${G.s} equações. <b>+${G.xp} XP</b></p><button class="b" onclick="corrida()">Jogar de novo</button> <button class="b s" onclick="go('jg')">Sair</button></div>`:`<div class="c cc"><h2 style="justify-content:center">${rn('CORRIDA DAS EQUAÇÕES')}</h2><p>Tempo: <b id="tm">${G.tm}</b>s · Acertos: ${G.s}</p><div class="fgb" aria-hidden="true"><i id="fg" style="width:${(G.T-G.tm)/G.T*100}%"></i></div><p class="mu">A névoa avança. Resolva antes que ela chegue!</p><p class="wd" style="letter-spacing:.05em">${G.eq}</p><label for="in">Valor de x</label><input id="in" type="number" onkeydown="if(event.key=='Enter')ans()"> <button class="b" onclick="ans()">Enviar</button><p role="status">${G.m}</p><button class="b s" onclick="go('jg')">Sair do jogo</button></div>`;
+const JGD={forca:['Forca da gramática','Aa','Português. Descubra a palavra antes que as 6 folhas caiam. Vitória vale 25 XP.'],corrida:['Corrida das equações','x²','Matemática. Resolva o máximo em 40 segundos. Cada acerto vale 5 XP.']};
+const JI=k=>`<div class="c"><h2><span class="ic">${JGD[k][1]}</span>${JGD[k][0]}</h2><p>${JGD[k][2]}</p><button class="b" onclick="${k}()">Jogar</button></div>`;
+const JG=()=>PG(G?G.ui():`<h1>${rn('JOGOS')}</h1>`+(SB=='all'?`<p class="mu">Treine se divertindo e ganhe XP extra. Partidas concluídas: ${S.g}.</p><div class="g2">${JI('forca')+JI('corrida')}</div>`:JI(SB)));
+
+
+const NL=['Desconhecimento','Precário','Insuficiente','Mediano','Bom','Excelente'];
+const IND=a=>[['Extensão',a.w>=200&&a.w<=450,`${a.w} palavras. O ideal fica entre 200 e 450 (cerca de 7 a 30 linhas).`],['Estrutura',a.p>=4&&a.p<=6,`${a.p} parágrafos. O modelo costuma ter introdução, dois de desenvolvimento e conclusão (uma linha em branco ou quebra separa os parágrafos).`],['C1 · Frases',a.lg==0,a.lg?`${a.lg} frase(s) com mais de 40 palavras. Considere dividir.`:'Nenhuma frase excessivamente longa.'],['C2 · Repertório',a.rpt,a.rpt?'Há indício de citação ou dado de apoio.':'Não encontrei citação nem dado. Um repertório legitimado fortalece o texto.'],['C4 · Conectivos',a.cn>=5,`${a.cn} conectivos diferentes. Procure usar 5 ou mais.`],['C4 · Repetição',!a.rep.length,a.rep.length?'Palavras muito repetidas: '+a.rep.join(', ')+'.':'Sem repetição excessiva de palavras longas.'],['C5 · Proposta',a.pI>=4,`${a.pI} de 5 elementos (agente, ação, meio, finalidade, detalhamento) no último parágrafo.`]].map(i=>`<div class="row"><span><b>${i[1]?'✓':'!'} ${i[0]}.</b> ${i[2]}</span></div>`).join('');
+const RES=r=>`<div class="c"><h2>Pré-análise automática</h2>${IND(r.a)}<p class="mu">Verifica só estrutura e indícios. Não avalia ortografia, argumentos nem gera nota. A nota vem da rubrica.</p><button class="b" onclick="RB=${r.id};sub('rub')">Avaliar com a rubrica</button></div>`;
+function rsave(e){e.preventDefault();const t=RDT.t.trim(),x=RDT.x.trim();if(!t||(x.match(/\S+/g)||[]).length<30){MSG=['er','Informe o tema e escreva ao menos 30 palavras.'];R();return}
+  run(async()=>{try{const r=await api('POST','/api/redacoes',{tema:t,texto:x});RDL.unshift(r);RV=r.id;RDT={t:'',x:''};MSG=null;await carregar()}catch(x2){MSG=['er',x2.message]}R()})}
+const ESC=()=>{const r=RDL.find(x=>x.id==RV);return `<div class="c"><h2>Escreva sua redação</h2><p class="mu">Texto dissertativo-argumentativo no modelo do Enem. Salvar uma redação vale +15 XP.</p><form onsubmit="rsave(event)" novalidate><label for="rt">Tema</label><input id="rt" list="tm" value="${esc(RDT.t)}" oninput="RDT.t=this.value"><datalist id="tm">${CAT.temas.map(t=>`<option value="${esc(t)}">`).join('')}</datalist><label for="rx">Texto (<span id="wc">${(RDT.x.match(/\S+/g)||[]).length}</span> palavras)</label><textarea id="rx" rows="14" oninput="RDT.x=this.value;$('wc').textContent=(this.value.match(/\S+/g)||[]).length">${esc(RDT.x)}</textarea><p aria-live="polite">${MSG?`<span class="${MSG[0]}" role="alert">${MSG[1]}</span>`:''}</p><button class="b" type="submit">Analisar e salvar</button></form></div>`+(r?RES(r):'')};
+const tot=r=>r.r?r.r.reduce((a,b)=>a+b,0):0;
+const RUB=()=>{if(!RDL.length)return `<div class="c"><p>Você ainda não tem redações salvas.</p><button class="b" onclick="sub('esc')">Escrever agora</button></div>`;const e=RDL.find(r=>r.id==RB)||RDL[0];
+  return `<div class="c"><h2>Rubrica das 5 competências</h2><p class="mu">Use como autoavaliação ou como correção do professor. Cada competência vale de 0 a 200 pontos.</p><form onsubmit="rrub(event)"><label for="re">Redação</label><select id="re" onchange="RB=this.value;R()">${RDL.map(r=>`<option value="${r.id}" ${r.id==e.id?'selected':''}>${esc(r.t)} · ${r.d}</option>`).join('')}</select>${CP.map((c,i)=>`<label for="c${i}">${c[0]} · ${c[1]}</label><p class="hint">${c[2]}</p><select id="c${i}" onchange="rtot()">${NL.map((l,j)=>`<option value="${j*40}" ${(e.r?e.r[i]:0)==j*40?'selected':''}>${j*40} · ${l}</option>`).join('')}</select>`).join('')}<p><b>Nota total: <span id="tot">${tot(e)}</span> / 1000</b></p><label for="nt">Comentário</label><textarea id="nt" rows="4">${esc(e.n)}</textarea><button class="b" type="submit">Salvar avaliação</button></form></div>`};
+function rtot(){$('tot').textContent=CP.reduce((a,c,i)=>a+ +$('c'+i).value,0)}
+function rrub(ev){ev.preventDefault();const e=RDL.find(r=>r.id==$('re').value),c=CP.map((x,i)=>+$('c'+i).value),n=$('nt').value;run(async()=>{await api('PUT','/api/redacoes/'+e.id+'/avaliacao',{c,comentario:n});e.r=c;e.n=n;RB=e.id;sub('hist')})}
+function rdel(id){if(confirm('Excluir esta redação?'))run(async()=>{await api('DELETE','/api/redacoes/'+id);RDL=RDL.filter(r=>r.id!=id);R()})}
+const HIST=()=>!RDL.length?`<div class="c"><p>Nenhuma redação ainda.</p><button class="b" onclick="sub('esc')">Escrever agora</button></div>`:RDL.map(r=>`<details class="c"><summary><b>${esc(r.t)}</b> · ${r.d} · ${r.a.w} palavras · ${r.r?tot(r)+' / 1000':'sem avaliação'}</summary>${r.r?CP.map((c,i)=>`<div class="row"><span>${c[0]} · ${c[1]}</span><b>${r.r[i]}</b></div><div class="bar"><i style="width:${r.r[i]/2}%"></i></div>`).join('')+(r.n?`<p><b>Comentário:</b> ${esc(r.n)}</p>`:''):'<p class="mu">Ainda sem rubrica.</p>'}<h3>Pré-análise</h3>${IND(r.a)}<h3>Texto</h3><p style="white-space:pre-wrap">${esc(r.x)}</p><button class="b" onclick="RB=${r.id};sub('rub')">${r.r?'Reavaliar':'Avaliar'}</button><button class="b s" onclick="rdel(${r.id})">Excluir</button></details>`).join('');
+const RD=()=>PG(`<h1>${rn('REDAÇÃO')}</h1>`+(SB=='esc'?ESC():SB=='rub'?RUB():HIST()));
+
+
+const TNX=t=>TPS.find(x=>x[0]==t)[2],ts=s=>TPS.filter(t=>t[1]==s);
+const AV=t=>CAT.assuntos.find(a=>a.codigo==t).disponiveis;
+let SC={pt:{t:[],n:0},mat:{t:[],n:0}},X=null;
+const avs=s=>ts(s).filter(t=>SC[s].t.includes(t[0])).reduce((a,t)=>a+AV(t[0]),0);
+function stg(s,t){const a=SC[s].t,i=a.indexOf(t);i<0?a.push(t):a.splice(i,1);MSG=null;R()}
+function sall(s){SC[s].t=SC[s].t.length==ts(s).length?[]:ts(s).map(t=>t[0]);MSG=null;R()}
+function sn(s,v){SC[s].n=Math.max(0,Math.floor(+v)||0);MSG=null;R()}
+function sgen(){
+  const tn=SC.pt.n+SC.mat.n;let e='';
+  if(!tn)e='Escolha quantas questões quer em ao menos uma disciplina.';
+  else if(tn>LIM)e=`O limite é de ${LIM} questões por simulado. Você pediu ${tn}.`;
+  else for(const s of ['pt','mat']){if(SC[s].n&&!SC[s].t.length){e=`Selecione ao menos um assunto de ${NM[s]}.`;break}if(SC[s].n>avs(s)){e=`${NM[s]} tem só ${avs(s)} questões nos assuntos escolhidos. Reduza a quantidade ou marque mais assuntos.`;break}}
+  if(e){MSG=['er',e];R();return}
+  run(async()=>{try{const r=await api('POST','/api/simulados/gerar',{pt:{assuntos:SC.pt.t,n:SC.pt.n},mat:{assuntos:SC.mat.t,n:SC.mat.n}});X={id:r.id_sessao,it:r.itens.map(QI),n:0,ans:[],fin:0,w:0,res:null};MSG=null;AN=1}catch(x){MSG=['er',x.message]}R()})}
+function xsel(j){X.ans[X.n]=j;X.w=0;R()}
+function xgo(d){X.n=Math.min(X.it.length-1,Math.max(0,X.n+d));R()}
+function xj(i){X.n=i;R()}
+function xfin(f){const u=X.it.filter((q,i)=>X.ans[i]==null).length;if(u&&!f){X.w=u;R();return}
+  run(async()=>{const resp=X.it.map((q,i)=>X.ans[i]==null?null:{id_item:q.id,escolha:X.ans[i]}).filter(Boolean);
+    const r=await api('POST','/api/sessoes/'+X.id+'/finalizar',{respostas:resp});
+    r.revisao.forEach(q=>{q.enunciado=esc(q.enunciado);q.alternativas=q.alternativas.map(esc);q.explicacao=esc(q.explicacao)});
+    X.res=r;X.fin=1;SMH=null;AN=1;await carregar();R()})}
+const XQ=()=>{const q=X.it[X.n],L=X.it.length,a=X.ans[X.n];return `<div class="c"><p class="mu">${NM[q.s]} · questão ${X.n+1} de ${L} · ${X.ans.filter(v=>v!=null).length} respondidas</p><h2 class="qt">${q.q}</h2>${q.o.map((t,j)=>`<button class="opt" style="${a==j?'background:var(--mi);border-width:5px':''}" aria-pressed="${a==j}" onclick="xsel(${j})">${a==j?'● ':''}${t}</button>`).join('')}<button class="b s" ${X.n==0?'disabled':''} onclick="xgo(-1)">← Anterior</button><button class="b" ${X.n==L-1?'disabled':''} onclick="xgo(1)">Próxima →</button></div><div class="c"><h2>Questões</h2><div class="keys">${X.it.map((q,i)=>`<button class="k" style="${X.ans[i]!=null?'background:var(--mi)':''}" aria-current="${i==X.n}" aria-label="Questão ${i+1}${X.ans[i]!=null?', respondida':''}" onclick="xj(${i})">${i+1}</button>`).join('')}</div>${X.w?`<p role="alert"><span class="er">${X.w} sem resposta</span></p><button class="b" onclick="xfin(1)">Finalizar mesmo assim</button><button class="b s" onclick="X.w=0;R()">Continuar</button>`:`<button class="b" onclick="xfin()">Finalizar simulado</button>`}<button class="b s" onclick="if(confirm('Abandonar o simulado? Suas respostas serão perdidas.')){X=null;R()}">Abandonar</button></div>`};
+const XRES=()=>{const r=X.res,pd=r.por_disciplina,pa=r.por_assunto;
+  return `<div class="c cc"><h2 style="justify-content:center">${rn('RESULTADO')}</h2><p>Você acertou <b>${r.acertos} de ${r.total}</b> (${Math.round(r.acertos/r.total*100)}%). <b>+${r.xp} XP</b></p></div><div class="c"><h2>Por disciplina</h2>${['pt','mat'].filter(s=>pd[s]).map(s=>`<div class="row"><span>${NM[s]}</span><b>${pd[s][0]}/${pd[s][1]}</b></div><div class="bar"><i style="width:${pd[s][0]/pd[s][1]*100}%"></i></div>`).join('')}<h2 style="margin-top:16px">Por assunto</h2>${Object.keys(pa).map(t=>`<div class="row"><span>${TNX(t)}</span><span class="${pa[t][0]/pa[t][1]<.5?'er':'ok'}">${pa[t][0]}/${pa[t][1]}</span></div>`).join('')}</div><div class="c"><h2>Revisão</h2>${r.revisao.map((q,i)=>`<details><summary>${q.acertou?'✓':'✗'} Questão ${i+1}: ${q.enunciado}</summary><p>Sua resposta: <b>${q.escolha==null?'em branco':q.alternativas[q.escolha]}</b><br>Correta: <b>${q.alternativas[q.correta_pos]}</b></p><p class="mu">${q.explicacao}</p></details>`).join('')}</div><button class="b" onclick="X=null;R()">Montar outro simulado</button>`};
+const SCFG=()=>{const tn=SC.pt.n+SC.mat.n;return `<p class="mu">Escolha as disciplinas, os assuntos da grade do Enem e quantas questões quer em cada uma. Limite de ${LIM} questões por simulado.</p>`+['pt','mat'].map(s=>`<div class="c"><h2><span class="ic">${IC[s]}</span>${NM[s]}</h2><button class="b s" onclick="sall('${s}')">${SC[s].t.length==ts(s).length?'Desmarcar todos':'Marcar todos'}</button>${ts(s).map(t=>`<label class="ck"><input type="checkbox" ${SC[s].t.includes(t[0])?'checked':''} onchange="stg('${s}','${t[0]}')"> ${t[2]} <span class="mu">(${AV(t[0])} questões)</span></label>`).join('')}<label for="n_${s}">Quantidade de questões de ${NM[s]}</label><input id="n_${s}" type="number" min="0" max="${LIM}" value="${SC[s].n}" onchange="sn('${s}',this.value)"><p class="hint">${avs(s)} questões disponíveis nos assuntos marcados.</p></div>`).join('')+`<div class="c"><p><b>Total: ${tn} de ${LIM} questões</b></p><div class="bar" role="progressbar" aria-valuenow="${Math.min(tn,LIM)}" aria-valuemin="0" aria-valuemax="${LIM}"><i style="width:${Math.min(100,tn/LIM*100)}%"></i></div><p aria-live="polite">${MSG?`<span class="${MSG[0]}" role="alert">${MSG[1]}</span>`:''}</p><button class="b" onclick="sgen()">Gerar simulado</button></div>`};
+const SHIST=()=>!SMH.length?`<div class="c"><p>Você ainda não fez simulados.</p><button class="b" onclick="sub('cfg')">Montar simulado</button></div>`:`<div class="c">${SMH.map(r=>`<div class="row"><span>${r.d} · ${r.n} questões${['pt','mat'].filter(s=>r.s[s][1]).map(s=>' · '+NM[s]+' '+r.s[s][0]+'/'+r.s[s][1]).join('')}</span><b>${r.c}/${r.n} (${Math.round(r.c/r.n*100)}%)</b></div>`).join('')}</div>`;
+const SMV=()=>PG(`<h1>${rn('SIMULADOS')}</h1>`+(SB=='hist'?SHIST():X?(X.fin?XRES():XQ()):SCFG()));
+
+
+const PF=()=>`<h1>${rn('DESEMPENHO')}</h1><div class="g2">${['pt','mat'].map(k=>`<div class="c"><h2><span class="ic">${IC[k]}</span>${NM[k]}</h2><p class="mu">${S.st[k][1]} acertos em ${S.st[k][0]} questões (${acc(k)}%)</p><div class="bar"><i style="width:${acc(k)}%"></i></div><p>${TP.filter(t=>t[1]==k).map(t=>`<b>${t[2]}</b>: ${S.dg.s[t[0]]}/2 no teste`+(PL().includes(t[0])?'<br>'+LV.map((n,i)=>`${S.d[t[0]+i]>=PS?'★':'☆'} ${n}${S.d[t[0]+i]!=null?' ('+S.d[t[0]+i]+'%)':''}`).join(' · '):' · sem reforço necessário')).join('<br>')}</p></div>`).join('')}</div><div class="c" style="margin-top:20px"><h2>Diário de campo</h2><p class="mu">Cada medalha é uma espécie encontrada na floresta.</p><div class="g3">${S.med.map(m=>`<div class="med${m.ok?'':' off'}"><span aria-hidden="true">${m.icone}</span><b>${esc(m.nome)}</b><small>${m.ok?'Encontrado!':esc(m.descricao)}</small></div>`).join('')}</div></div>${RZ==0?'<button class="b s" onclick="RZ=1;R()">Zerar progresso</button>':RZ==1?'<div class="c"><p><b>Confirma a ação?</b> Seu XP, níveis, medalhas e o teste inicial serão apagados.</p><button class="b" onclick="RZ=2;R()">Continuar</button><button class="b s" onclick="RZ=0;R()">Cancelar</button></div>':'<div class="c"><p><b>Deseja realmente zerar?</b> Não dá para desfazer. Você refará o teste inicial.</p><button class="b" onclick="zerar()">Sim, zerar</button><button class="b s" onclick="RZ=0;R()">Não</button></div>'}`;
+function cf(k){if(k=='th')CF.th={auto:'light',light:'dark',dark:'auto'}[CF.th];else CF[k]=CF[k]?0:1;ap();R();api('PUT','/api/config',{th:CF.th,sn:CF.sn?1:0,rm:CF.rm?1:0}).catch(e=>{ERR=e.message;R()})}
+function zerar(){run(async()=>{await api('POST','/api/progresso/zerar',{confirmar:true});await carregar();RZ=0;D=null;X=null;SMH=null;R()})}
+const CT=()=>`<h1>${rn('CONTA')}</h1><div class="c"><p><b>${esc(S.n)}</b><br><span class="mu">${esc(S.email)}</span></p></div><div class="c"><h2>Configurações</h2><div class="row"><span>Tema da floresta</span><button class="b s" onclick="cf('th')">${{auto:'Automático',light:'Dia',dark:'Noite'}[CF.th]}</button></div><div class="row"><span>Som</span><button class="b s" aria-pressed="${!!CF.sn}" onclick="cf('sn')">${CF.sn?'Ligado':'Desligado'}</button></div><div class="row"><span>Reduzir movimento</span><button class="b s" aria-pressed="${!!CF.rm}" onclick="cf('rm')">${CF.rm?'Ligado':'Desligado'}</button></div></div><button class="b" onclick="out()">Sair da conta</button>`;
+
+const VW={home:HM,tr:TR,jg:JG,sm:SMV,rd:RD,pf:PF,cf:CT};
+function R(){
+  const a=$('app');
+  if(BOOT){a.innerHTML='<p class="mu">Carregando…</p>';return}
+  if(!CAT){a.innerHTML=`<div class="c"><p><span class="er" role="alert">${esc(ERR||'Não foi possível carregar o SIGMA.')}</span></p><button class="b" onclick="location.reload()">Tentar de novo</button></div>`;return}
+  if(!me){a.innerHTML=AUV();return}
+  if(!S.dg)V='dg';
+  if(V=='dg'&&!D&&!DLD&&!ERR)dgStart();
+  if(V=='rd'&&RDL===null&&!LDG.rd&&!ERR)ldl('rd');
+  if(V=='sm'&&SB=='hist'&&SMH===null&&!LDG.sm&&!ERR)ldl('sm');
+  const err=ERR?`<div class="c" role="alert"><p><span class="er">${esc(ERR)}</span></p><button class="b s" onclick="ERR=null;R()">Fechar</button></div>`:'';
+  const wait=(V=='rd'&&RDL===null)||(V=='sm'&&SB=='hist'&&SMH===null);
+  const body=V=='dg'?(D?DGV():'<p class="mu">Preparando o teste…</p>'):wait?PG('<p class="mu">Carregando…</p>'):VW[V]();
+  a.innerHTML=HD()+(V=='dg'||V=='home'?'':BKB())+err+`<main class="${sc().trim()}">${body}</main>`;
+  const i=$('in');if(i)i.focus();
+}
+if(VW[location.hash.slice(1)]){V=location.hash.slice(1);SB=SBI(V)}
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(me&&VW[v]&&v!=V)go(v)});
+ap();R();boot();
+</script>
+</body>
+</html>
